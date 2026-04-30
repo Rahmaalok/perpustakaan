@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "title": "Pulang",
+        "author": "Tere Liye",
+        "stock": 3
+    },
+    {
+        "id": 2,
+        "title": "Laskar Pelangi",
+        "author": "Andrea Hirata",
+        "stock": 2
+    },
+    {
+        "id": 3,
+        "title": "Bumi Manusia",
+        "author": "Pramoedya Ananta Toer",
+        "stock": 1
+    },
+    {
+        "id": 4,
+        "title": "Filosofi Teras",
+        "author": "Henry Manampiring",
+        "stock": 4
+    },
+    {
+        "id": 5,
+        "title": "Atomic Habits",
+        "author": "James Clear",
+        "stock": 2
+    },
+    {
+        "id": 6,
+        "title": "Sapiens",
+        "author": "Yuval Noah Harari",
+        "stock": 1
+    }
+]
